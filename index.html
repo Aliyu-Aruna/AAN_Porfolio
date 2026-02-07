@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aliyu Aruna - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+</head>
+<body>
+
+<!-- ===== HEADER WITH TASKBAR ===== -->
+<header class="taskbar">
+    <div class="logo">
+        <span class="logo-text">ALITEL</span>
+    </div>
+    <nav class="nav-menu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+
+    </nav>
+    <div class="hamburger">
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+    </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<nav class="mobile-menu">
+    <a href="#home" class="mobile-nav-link">Home</a>
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#skills" class="mobile-nav-link">Skills</a>
+    <a href="#experience" class="mobile-nav-link">Experience</a>
+    <a href="#education" class="mobile-nav-link">Education</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+</nav>
+
+<!-- ===== ANIMATED BACKGROUND ===== -->
+<div class="animated-bg">
+    <canvas id="particleCanvas"></canvas>
+</div>
+
+<!-- ===== HERO SECTION ===== -->
+<section id="home" class="hero">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1 class="welcome-text">Welcome to My Portfolio</h1>
+            <div class="typing-container">
+                <p class="typing-text"></p>
+                <span class="cursor"></span>
+            </div>
+            <h2 class="fade-in">Aliyu Aruna Njaire</h2>
+            <p class="fade-in-delay">Network & Telecom Engineer | Web Developer | Graphics Designer</p>
+            <a href="#contact" class="btn fade-in-delay-2">Contact Me</a>
+        </div>
+        <div class="hero-image">
+            <img src="image/my_pic.jpg" alt="my pic" class="profile-pic">
+        </div>
+    </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section bg-light reveal">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Engineering student at NAHPI, University of Bamenda with a passion for innovative technology solutions. With hands-on experience in Web Development, Networking, and Telecom Engineering through internships at Traitz Tech and CAMTEL, I bring both theoretical knowledge and practical expertise. I specialize in FTTH installation, maintenance, and troubleshooting of telecom networks. Fluent in English with intermediate French skills, I'm committed to delivering excellence in every project I undertake. I also do graphic designing (like flyers,logos and banners) using tools like Canva and Photoshop.) 
+        </p>
+    </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section bg-light reveal">
+    <div class="container">
+        <h2>Skills</h2>
+        <div class="skill reveal-child">
+            <h3>Networking & Telecom (Using CISCO Packet Tracer Software)</h3>
+            <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
+        </div>
+        <div class="skill">
+            <h3>Web Development (FRONT-END: HTML/CSS/KJS AND BACK-END: Express.js)</h3>
+            <div class="progress-bar"><div class="progress" style="width:80%"></div></div>
+        </div>
+        <div class="skill">
+            <h3>Graphics Design(Using Canva, Photoshop)</h3>
+            <div class="progress-bar"><div class="progress" style="width:70%"></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education" class="section reveal">
+    <div class="container">
+        <h2>Education</h2>
+        <ul>
+            <li>
+                <p><strong>Ordinary Level Certificate(A/L)</strong> – GBHS Bare (2016-2021)</p>                 
+                <p><strong>Advanced Level Certificate(A/L)</strong> – GBHS Nkongsamba (2021-2023)</p>
+                <p><strong>Bachelor in Computer Engineering</strong> – NAHPI, University of Bamenda (Next Academic Year)</p>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience" class="section bg-light reveal">
+    <div class="container">
+        <h2>Internships & Experience</h2>
+        <ul>
+            <li>Traitz Tech – Web Development Internship (1 Month)
+                <ul>
+                    <li>Front-end Development(HTML/CSS/JS
+                        /taiwindcss/vue.js)
+                        <p>I worked on building responsive websites and user interfaces using modern web technologies.I built several responsive websites and user interfaces using HTML, CSS, JavaScript, Tailwind CSS, and Vue.js.I work on projects like Magasine websites,wheather apps using API,Timers.</p>
+                    </li>
+                    <li>Back-end Development (Express.js)
+                        <p>I developed server-side applications and APIs using Express.js, handling database interactions and implementing authentication features. I built server-side applications and APIs using Express.js, managing database(mongoDB) interactions and implementing authentication features for various projects like Rest APIs,Blog APIs,User Authentication using tool like JWT.</p>
+                    </li>
+                </ul>
+            </li>
+            <li>CAMTEL – Telecom Internship (3 Months)  
+                <ul>
+                    <li>CERAF Branch – Optical Fiber Network. I work on installation and maintenance of optical fiber networks.</li>
+                    <li>CESIR Branch -I used CISCO to configure and troubleshoot network devices and manage network security.</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section id="certifications" class="section reveal">
+    <div class="container">
+        <h2>Certifications</h2>
+        <div class="certificate">
+            <p class="cert-title">Certificate of Completion – CAMTEL Internship</p>
+            <button class="cert-toggle-btn" onclick="toggleCertificate()">Click to view certificate</button>
+            <img id="camtelCert" src="image/Camtel_Internship _Certificate.jpg" alt="CAMTEL Certificate" style="display: none;">
+        </div>
+    </div>
+</section>
+
+<!-- ===== LANGUAGES ===== -->
+<section id="languages" class="section reveal">
+    <div class="container">
+        <h2>Languages</h2>
+        <div class="languages-container">
+            <div class="language-item">
+                <h3>English</h3>
+                <p>Fluent</p>
+            </div>
+            <div class="language-item">
+                <h3>French</h3>
+                <p>Intermediate</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT INFO ===== -->
+<section id="contact" class="section reveal">
+    <div class="container">
+        <h2>Contact Information</h2>
+        <div class="contact-info-grid">
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <h3>Phone</h3>
+                <p><a href="tel:+237672506441">+237 672 506 441</a></p>
+                <p><a href="tel:+237686218845">+237 686 218 845</a></p>
+                <p><a href="tel:+237622018211">+237 622 018 211</a></p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <p><a href="mailto:aliyuaruna35@gmail.com">aliyuaruna35@gmail.com</a></p>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-linkedin"></i>
+                <h3>LinkedIn</h3>
+                <p><a href="https://linkedin.com/in/Aliyu-Aruna" target="_blank">Aliyu Aruna</a></p>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-github"></i>
+                <h3>GitHub</h3>
+                <p><a href="https://github.com/Aliyu-Aruna" target="_blank">@Aliyu-Aruna</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT FORM ===== -->
+<section id="contact-form" class="section bg-light reveal">
+    <div class="container">
+        <h2>Send Me a Message</h2>
+        <p style="text-align: center; margin-bottom: 40px; color: #666;">Location: Bamenda, Cameroon</p>
+        <form id="contactForm" action="https://formspree.io/f/xaqdwvvk" method="POST">
+            <input type="text" id="from_name" name="from_name" placeholder="Your Name" required>
+            <input type="email" id="from_email" name="from_email" placeholder="Your Email" required>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p class="form-note" id="formMessage" style="margin-top: 20px; display: none; color: #0066cc;"></p>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <p>&copy; 2026 AAN. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
